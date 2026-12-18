@@ -1,12 +1,12 @@
 {
   "name": "fengji-local-replica",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
-    "check": "node --check app.js && node --check server.mjs && node --check monitor/controller.js && node --check monitor/worker.js",
+    "check": "node --check app.js && node --check server.mjs && node --check monitor/controller.js && node --check monitor/worker.js && node --check ocr/controller.js && node --check ocr/parsers.js",
     "test": "node --test test/*.test.js"
   }
 }
