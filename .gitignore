@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+DEPLOYMENT.md
+*.pem
+*.key
+frpc.toml
+coverage/
